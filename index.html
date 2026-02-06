@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío - Lista de Tareas</title>
+    <link rel="stylesheet" href="./assets/CSS/estilos.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <div class="input-section">
+            <label>Nueva tarea</label>
+            <div class="input-group">
+                <input type="text" id="nuevaTareaInput" placeholder="Ej: Estudiar JavaScript...">
+                <button id="btnAgregar">Agregar</button>
+            </div>
+        </div>
+
+        <div class="resumen-section">
+            <p>Total: <span id="totalTareas">0</span></p>
+            <p>Realizadas: <span id="tareasRealizadas">0</span></p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Tarea</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="listaTareas">
+                <!-- Se llena dinámicamente -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./assets/JS/script.js"></script>
